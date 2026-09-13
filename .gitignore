@@ -1,0 +1,30 @@
+# Python and local environments
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+*.egg-info/
+build/
+dist/
+.pytest_cache/
+.coverage
+htmlcov/
+.ipynb_checkpoints/
+
+# Generated datasets, checkpoints, figures, and caches
+training_outputs*/
+evaluation_outputs*/
+spectra_csv*/
+*.pt
+*.pth
+.mplconfig/
+
+# Editor and operating-system files
+.DS_Store
+.idea/
+.vscode/
+*.swp
+.env
+.env.*
+!.env.example
