@@ -1,4 +1,4 @@
-# Honeycomb Spectra Models
+# Inverse-Neutron-ML
 
 Code accompanying the paper *"Solving the Inverse Neutron Scattering Problem with Neural Networks"* by Jingyi Luo, Fletcher Williams, David Dahlbom, Cristian D. Batista, Angkun Wu, and Hao Zhang.
 

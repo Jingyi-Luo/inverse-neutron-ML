@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+type: software
+title: "Inverse-Neutron-ML"
+authors:
+  - family-names: Luo
+    given-names: Jingyi
+  - family-names: Williams
+    given-names: Fletcher
+  - family-names: Dahlbom
+    given-names: David
+  - family-names: Batista
+    given-names: Cristian D.
+  - family-names: Wu
+    given-names: Angkun
+  - family-names: Zhang
+    given-names: Hao
+repository-code: "https://github.com/Jingyi-Luo/inverse-neutron-ML"
+license: MIT
