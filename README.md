@@ -138,6 +138,8 @@ Add `--noise-model poisson --T 1000` for measurement noise. Use `--seed` (defaul
 
 Run any script with `--help` for its complete argument list. Generated output directories and checkpoints are excluded by `.gitignore`; custom output folders may need additional ignore entries.
 
-## License
+## Licence and Citation
 
 This project is distributed under the [MIT License](LICENSE).
+
+If you use this work in research or other published work, see [CITATION.cff](https://github.com/Jingyi-Luo/Product_search_ranking_agent/blob/main/CITATION.cff) for the preferred citation.
