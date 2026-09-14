@@ -1,6 +1,6 @@
 # Inverse-Neutron-ML
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.22752569.svg)](https://doi.org/10.5281/zenodo.22752569)
+[![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.22752569-blue)](https://doi.org/10.5281/zenodo.22752569)
 
 Code accompanying the paper *"Solving the Inverse Neutron Scattering Problem with Neural Networks"* by Jingyi Luo, Fletcher Williams, David Dahlbom, Cristian D. Batista, Angkun Wu, and Hao Zhang.
 
