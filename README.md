@@ -1,5 +1,7 @@
 # Inverse-Neutron-ML
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.22752569.svg)](https://doi.org/10.5281/zenodo.22752569)
+
 Code accompanying the paper *"Solving the Inverse Neutron Scattering Problem with Neural Networks"* by Jingyi Luo, Fletcher Williams, David Dahlbom, Cristian D. Batista, Angkun Wu, and Hao Zhang.
 
 Neural networks for predicting honeycomb-lattice exchange parameters from synthetic spin-wave spectra. The pipeline generates spectra on demand, trains a classifier for the sign of `J1` and a regressor for `J2` through `J8`, and evaluates predictions on saved and random parameter sets.
