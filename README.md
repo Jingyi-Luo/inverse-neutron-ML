@@ -142,4 +142,4 @@ Run any script with `--help` for its complete argument list. Generated output di
 
 This project is distributed under the [MIT License](LICENSE).
 
-If you use this work in research or other published work, see [CITATION.cff](https://github.com/Jingyi-Luo/Product_search_ranking_agent/blob/main/CITATION.cff) for the preferred citation.
+If you use this work in research or other published work, see [CITATION.cff](https://github.com/Jingyi-Luo/inverse-neutron-ML/blob/main/CITATION.cff) for the preferred citation.
