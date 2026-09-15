@@ -1,0 +1,7 @@
+model_type,dataset,overall_scaled_relative_error
+CNN2D,test_split,0.0395692475140094
+CNN2D,random,0.0492582805454731
+CNN1D,test_split,0.0353424847126007
+CNN1D,random,0.0437273979187011
+FFNN,test_split,0.0359520241618156
+FFNN,random,0.0475075989961624
